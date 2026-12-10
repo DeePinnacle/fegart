@@ -1,0 +1,23 @@
+{
+  "status": "ready",
+  "originalFilePath": "videos\\video-cta.mp4",
+  "provider": "mux",
+  "providerMetadata": {
+    "mux": {
+      "uploadId": "RNEhAMyNuDWanPkw01LOj8awiz01DLZ7nfiMPIkySsqDs",
+      "assetId": "IMV9udaHMxJr5z9BSzQcLvLVVC9BC801jsT402lw028O7E",
+      "playbackId": "q600XH3rxfxWN63EZOzEA01spmDBr01FMXPAr8otVqzxG00"
+    }
+  },
+  "createdAt": 1796841919331,
+  "updatedAt": 1796842192411,
+  "size": 13316535,
+  "sources": [
+    {
+      "src": "https://stream.mux.com/q600XH3rxfxWN63EZOzEA01spmDBr01FMXPAr8otVqzxG00.m3u8",
+      "type": "application/x-mpegURL"
+    }
+  ],
+  "poster": "https://image.mux.com/q600XH3rxfxWN63EZOzEA01spmDBr01FMXPAr8otVqzxG00/thumbnail.webp",
+  "blurDataURL": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAAAwAgCdASoJABAAAQAcJaQAD4wQcPP2OTFMAAD+nCSPxHhKh//EJwlex97nfSt7rwt7Ghsp9XE41IV67v2Hq6BxvBH9U0rf2NmahmusR9zvig/5OqF0ZwCd5t69ij79jebc56iB3oc1BfWFKTBqDQP+f97ue0vlEtUf6bg9IAAAAA=="
+}
