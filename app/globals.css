@@ -599,6 +599,13 @@ body {
 
   .selected-artworks__controls {
     grid-column: 1;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.85rem;
+  }
+
+  .selected-artworks__controls > div {
+    align-self: flex-end;
   }
 
   .selected-artworks__details h3 {
@@ -2615,7 +2622,8 @@ body {
   }
 
   .category-browser__controls {
-    justify-content: flex-end;
+    width: 100%;
+    justify-content: space-between;
   }
 
   .category-browser__grid {
@@ -3468,7 +3476,8 @@ body {
   }
 
   .commission-section__controls {
-    justify-content: flex-end;
+    width: 100%;
+    justify-content: space-between;
   }
 
   .commission-section__grid--columns-3,
