@@ -91,6 +91,78 @@ const artworks: Artwork[] = [
     alt: "Textured landscape painting of a stream cascading through a green forest.",
     aspect: "landscape",
   },
+  {
+    id: "artwork-09",
+    title: "The open road",
+    categories: ["Painting"],
+    imageSrc: "/Vibrant-Highway.png",
+    alt: "Vibrant painting of a highway crossing a green landscape.",
+    aspect: "landscape",
+  },
+  {
+    id: "artwork-10",
+    title: "Portrait in red",
+    categories: ["Pencil Drawing", "Portraits"],
+    imageSrc: "/red-black.png",
+    alt: "Monochrome portrait of a smiling woman accented with red.",
+    aspect: "portrait",
+  },
+  {
+    id: "artwork-11",
+    title: "A bold stride",
+    categories: ["Painting"],
+    imageSrc: "/red-show.png",
+    alt: "Painting of a woman in red heels against a bright blue background.",
+    aspect: "portrait",
+  },
+  {
+    id: "artwork-12",
+    title: "The statesman",
+    categories: ["Pencil Drawing", "Portraits"],
+    imageSrc: "/tinubu.jpeg",
+    alt: "Detailed pencil portrait of a statesman in traditional attire.",
+    aspect: "portrait",
+  },
+  {
+    id: "artwork-13",
+    title: "The game",
+    categories: ["Painting", "Portraits"],
+    imageSrc: "/steph-curry.jpeg",
+    alt: "Painting of a basketball player shooting before a crowd.",
+    aspect: "landscape",
+  },
+  {
+    id: "artwork-14",
+    title: "Quiet confidence",
+    categories: ["Pencil Drawing", "Portraits"],
+    imageSrc: "/man-biro-art.png",
+    alt: "Detailed biro portrait of a man with curly hair.",
+    aspect: "portrait",
+  },
+  {
+    id: "artwork-15",
+    title: "Family bonds",
+    categories: ["Pencil Drawing", "Portraits"],
+    imageSrc: "/family-portrait.png",
+    alt: "Monochrome portrait of a family of three.",
+    aspect: "portrait",
+  },
+  {
+    id: "artwork-16",
+    title: "Crowned in blue",
+    categories: ["Pencil Drawing", "Portraits"],
+    imageSrc: "/biro-art.png",
+    alt: "Detailed blue biro portrait of a woman with curly hair.",
+    aspect: "portrait",
+  },
+  {
+    id: "artwork-17",
+    title: "Evening glow",
+    categories: ["Painting", "Watercolour"],
+    imageSrc: "/lamp.jpeg",
+    alt: "Painting of a glowing lantern surrounded by leaves and berries.",
+    aspect: "square",
+  },
 ];
 
 function getCategoryCount(category: Category) {
@@ -182,17 +254,33 @@ export default function CategoryBrowser() {
     >
       <div className="category-browser__inner">
         <header className="category-browser__intro">
-          <p className="category-browser__eyebrow">
+          <motion.p
+            className="category-browser__eyebrow"
+            initial={reduceMotion ? false : { opacity: 0, y: 16 }}
+            transition={{ duration: reduceMotion ? 0 : 0.7, ease: "easeOut" }}
+            viewport={{ amount: 0.6, once: true }}
+            whileInView={reduceMotion ? undefined : { opacity: 1, y: 0 }}
+          >
             <span>FEGART</span>
             <span aria-hidden="true" />
             <span>Archive explorer</span>
-          </p>
+          </motion.p>
           <h2 id="category-browser-title">
             Browse by <em>category</em>
           </h2>
-          <p className="category-browser__description">
+          <motion.p
+            className="category-browser__description"
+            initial={reduceMotion ? false : { opacity: 0, y: 18 }}
+            transition={{
+              delay: reduceMotion ? 0 : 0.12,
+              duration: reduceMotion ? 0 : 0.75,
+              ease: "easeOut",
+            }}
+            viewport={{ amount: 0.6, once: true }}
+            whileInView={reduceMotion ? undefined : { opacity: 1, y: 0 }}
+          >
             Explore the collection by medium and subject.
-          </p>
+          </motion.p>
         </header>
 
         <div className="category-browser__toolbar">

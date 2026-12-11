@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState, type ChangeEvent, type FormEvent } from "react";
 import useEmblaCarousel from "embla-carousel-react";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import Image from "next/image";
 import {
   ArrowDown,
   ArrowLeft,
@@ -35,6 +36,10 @@ const services: {
   title: string;
   description: string;
   visual: string;
+  image: string;
+  imageAlt: string;
+  imageFit: "cover" | "contain";
+  imagePosition: string;
 }[] = [
   {
     id: "individual-portrait",
@@ -44,6 +49,10 @@ const services: {
     title: "Individual",
     description: "A personal portrait created around your idea.",
     visual: "portrait",
+    image: "/man-biro-art.png",
+    imageAlt: "Detailed biro portrait of a man with curly hair.",
+    imageFit: "contain",
+    imagePosition: "center 38%",
   },
   {
     id: "couple-portrait",
@@ -53,6 +62,10 @@ const services: {
     title: "Couple",
     description: "A portrait commission for two people.",
     visual: "couple",
+    image: "/family-portrait.png",
+    imageAlt: "Black and white family portrait of a couple with their child.",
+    imageFit: "contain",
+    imagePosition: "center 42%",
   },
   {
     id: "family-portrait",
@@ -62,6 +75,10 @@ const services: {
     title: "Family",
     description: "Bring a family portrait concept to the artist.",
     visual: "family",
+    image: "/family-portrait.png",
+    imageAlt: "Black and white family portrait of a couple with their child.",
+    imageFit: "contain",
+    imagePosition: "center 42%",
   },
   {
     id: "corporate-portrait",
@@ -71,6 +88,10 @@ const services: {
     title: "Corporate",
     description: "Portrait commissions for corporate clients.",
     visual: "corporate",
+    image: "/Hb-Abubakar.png",
+    imageAlt: "Detailed monochrome portrait of a corporate officer.",
+    imageFit: "contain",
+    imagePosition: "center 38%",
   },
   {
     id: "custom-painting",
@@ -80,6 +101,10 @@ const services: {
     title: "Custom paintings",
     description: "Share a concept for a custom painting commission.",
     visual: "painting",
+    image: "/Vibrant-Highway.png",
+    imageAlt: "Vibrant painted landscape with a highway through green fields.",
+    imageFit: "cover",
+    imagePosition: "center",
   },
   {
     id: "abstract-artwork",
@@ -89,6 +114,10 @@ const services: {
     title: "Abstract artwork",
     description: "Discuss an abstract artwork concept and preferred medium.",
     visual: "abstract",
+    image: "/red-black.png",
+    imageAlt: "Bold abstract painting in red, blue, black and white.",
+    imageFit: "contain",
+    imagePosition: "center",
   },
   {
     id: "digital-artwork",
@@ -98,6 +127,10 @@ const services: {
     title: "Digital artwork",
     description: "Digital art is available as a commission medium.",
     visual: "digital",
+    image: "/Website_UI_mockup_category_browsing_12e71d71_2K.jpg",
+    imageAlt: "Digital archive interface displaying an artwork collection.",
+    imageFit: "cover",
+    imagePosition: "center",
   },
   {
     id: "other-custom-artwork",
@@ -107,6 +140,10 @@ const services: {
     title: "Other custom artwork",
     description: "Ask about a custom idea outside the listed services.",
     visual: "other",
+    image: "/horse-art.jpg",
+    imageAlt: "Stylized painting of a horse beneath a pink sky.",
+    imageFit: "cover",
+    imagePosition: "center 42%",
   },
 ];
 
@@ -413,10 +450,16 @@ export default function CommissionSection() {
               >
                 <article className="commission-section__service-card">
                   <div
-                    aria-hidden="true"
                     className={`commission-section__visual commission-section__visual--${service.visual}`}
                   >
-                    <span className="commission-section__visual-mark" />
+                    <Image
+                      alt={service.imageAlt}
+                      className={`commission-section__visual-image commission-section__visual-image--${service.imageFit}`}
+                      fill
+                      style={{ objectPosition: service.imagePosition }}
+                      sizes="(max-width: 640px) 90vw, (max-width: 1000px) 45vw, 25vw"
+                      src={service.image}
+                    />
                     <span className="commission-section__visual-index">
                       {service.index}
                     </span>
