@@ -175,7 +175,7 @@ function getCategoryCount(category: Category) {
   ).length;
 }
 
-function ArtworkImage({ src, alt }: { src?: string; alt: string }) {
+function ArtworkImage({ src, alt }: Readonly<{ src?: string; alt: string }>) {
   const [unavailable, setUnavailable] = useState(!src);
 
   if (!src || unavailable) {
