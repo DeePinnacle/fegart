@@ -41,7 +41,7 @@ const bookingLink =
 
 const menuLinks = [
   { href: "#artwork", label: "Artworks" },
-  { href: "#about", label: "About" },
+  { href: "/about", label: "About" },
   { href: commissionLink, label: "Commissions", external: true },
   { href: "tel:+2348105690080", label: "Contact" },
 ];

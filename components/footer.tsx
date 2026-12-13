@@ -2,10 +2,10 @@ import Link from "next/link";
 import { FaInstagram, FaWhatsapp } from "react-icons/fa";
 
 const navigation = [
-  { label: "Home", href: "#home" },
-  { label: "About", href: "#about" },
-  { label: "Works", href: "#artwork" },
-  { label: "Commissions", href: "#commissions" },
+  { label: "Home", href: "/#home" },
+  { label: "About", href: "/about" },
+  { label: "Works", href: "/#artwork" },
+  { label: "Commissions", href: "/#commissions" },
 ];
 
 const legalLinks = [
