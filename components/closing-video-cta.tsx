@@ -5,9 +5,7 @@ import { motion, useReducedMotion, type Variants } from "motion/react";
 import { FaWhatsapp } from "react-icons/fa";
 import homeFilm from "@videos/video-cta-silent.mp4";
 import "./closing-video-cta.module.css";
-
-const contactLink =
-  "https://wa.me/2348105690080?text=Hello%20FEGART%2C%20I%20would%20like%20to%20learn%20more%20about%20your%20art.";
+import { contactMessages, createWhatsAppLink } from "@/config/contact";
 
 const contentVariants: Variants = {
   hidden: {},
@@ -77,7 +75,7 @@ export default function ClosingVideoCta() {
           </motion.p>
           <motion.a
             className="fe-video-cta__contact"
-            href={contactLink}
+            href={createWhatsAppLink(contactMessages.general)}
             rel="noreferrer"
             target="_blank"
             variants={itemVariants}

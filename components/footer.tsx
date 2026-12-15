@@ -1,11 +1,18 @@
 import Link from "next/link";
 import { FaInstagram, FaWhatsapp } from "react-icons/fa";
+import {
+  contactDetails,
+  contactMessages,
+  createWhatsAppLink,
+  phoneHref,
+} from "@/config/contact";
 
 const navigation = [
   { label: "Home", href: "/#home" },
   { label: "About", href: "/about" },
-  { label: "Works", href: "/#artwork" },
+  { label: "Works", href: "/works" },
   { label: "Commissions", href: "/#commissions" },
+  { label: "Contact", href: "/contact" },
 ];
 
 const legalLinks = [
@@ -22,8 +29,6 @@ const legalLinks = [
   },
 ];
 
-const whatsappLink =
-  "https://wa.me/2348105690080?text=Hello%20FEGART%2C%20I%20would%20like%20to%20learn%20more%20about%20your%20art.";
 const copyrightYear = 2026;
 
 export default function Footer() {
@@ -61,7 +66,7 @@ export default function Footer() {
               <a
                 aria-label="Contact FEGART on WhatsApp"
                 className="inline-flex size-11 items-center justify-center border border-white/25 text-white transition-colors hover:border-[#e1556b] hover:bg-[#b80f2d] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#f0a3ae]"
-                href={whatsappLink}
+                href={createWhatsAppLink(contactMessages.general)}
                 rel="noopener noreferrer"
                 target="_blank"
               >
@@ -104,9 +109,9 @@ export default function Footer() {
               </p>
               <a
                 className="mt-4 inline-block text-sm text-white/72 transition-colors hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#f0a3ae]"
-                href="tel:+2348105690080"
+                href={phoneHref}
               >
-                +234 810 569 0080
+                {contactDetails.phoneDisplay}
               </a>
             </address>
           </div>

@@ -6,9 +6,7 @@ import { ArrowUpRight } from "lucide-react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { buttonVariants } from "@/components/ui/button";
-
-const contactLink =
-  "https://wa.me/2348105690080?text=Hello%20FEGART%2C%20I%20would%20like%20to%20learn%20more%20about%20your%20art.";
+import { contactMessages, createWhatsAppLink } from "@/config/contact";
 
 export default function ArtistAbout() {
   const sectionRef = useRef<HTMLElement>(null);
@@ -141,7 +139,7 @@ export default function ArtistAbout() {
               variant: "outline",
               className: "artist-about__cta",
             })}
-            href={contactLink}
+            href={createWhatsAppLink(contactMessages.general)}
             target="_blank"
             rel="noreferrer"
           >

@@ -11,8 +11,7 @@ import {
   ArrowUpRight,
   Paperclip,
 } from "lucide-react";
-
-const whatsappNumber = "2348105690080";
+import { createWhatsAppLink } from "@/config/contact";
 const commissionDisclaimer =
   "Submitting an inquiry does not mean a commission has been accepted. Work begins only after the quotation is accepted and the required deposit is paid.";
 
@@ -309,7 +308,7 @@ export default function CommissionSection() {
       .join("\n");
 
     window.location.assign(
-      `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`,
+      createWhatsAppLink(message),
     );
   };
 

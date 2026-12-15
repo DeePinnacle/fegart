@@ -1,4 +1,5 @@
 import { FaWhatsapp } from "react-icons/fa";
+import { createWhatsAppLink } from "@/config/contact";
 import "./floating-whatsapp-button.module.css";
 
 export default function FloatingWhatsAppButton() {
@@ -6,7 +7,7 @@ export default function FloatingWhatsAppButton() {
     <a
       aria-label="Chat with FEGART on WhatsApp"
       className="fe-whatsapp-float"
-      href="https://wa.me/2348105690080"
+      href={createWhatsAppLink()}
       rel="noopener noreferrer"
       target="_blank"
     >

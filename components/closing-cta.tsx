@@ -6,9 +6,7 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { motion, useReducedMotion } from "motion/react";
 import { ArrowUpRight } from "lucide-react";
 import { FaWhatsapp } from "react-icons/fa";
-
-const contactLink =
-  "https://wa.me/2348105690080?text=Hello%20FEGART%2C%20I%20would%20like%20to%20learn%20more%20about%20your%20art.";
+import { contactMessages, createWhatsAppLink } from "@/config/contact";
 
 export default function ClosingCta() {
   const reduceMotion = useReducedMotion();
@@ -119,7 +117,7 @@ export default function ClosingCta() {
             <div className="closing-cta__details flex flex-col gap-3 sm:flex-row">
               <a
                 className="inline-flex min-h-14 items-center justify-center gap-3 border border-[#b80f2d] bg-[#b80f2d] px-6 text-sm font-semibold text-white transition duration-300 hover:-translate-y-1 hover:border-[#d35468] hover:bg-[#d35468] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#f8f3ed]"
-                href={contactLink}
+                href={createWhatsAppLink(contactMessages.general)}
                 rel="noreferrer"
                 target="_blank"
               >
