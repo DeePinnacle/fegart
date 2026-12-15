@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
+import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight, Menu, X } from "lucide-react";
 import { Button, buttonVariants } from "@/components/ui/button";
@@ -105,7 +106,14 @@ export default function SiteNavigation() {
           className="home-hero__brand"
           href="/#home"
         >
-          FEGART
+          <Image
+            alt=""
+            height={64}
+            priority
+            sizes="(max-width: 820px) 128px, 164px"
+            src="/fegart-logo-2.png"
+            width={164}
+          />
         </Link>
 
         <nav aria-label="Main navigation" className="home-hero__links">
@@ -170,7 +178,20 @@ export default function SiteNavigation() {
             }}
           >
             <div className="home-hero__menu-header">
-              <span className="home-hero__brand">FEGART</span>
+              <Link
+                aria-label="FEGART home"
+                className="home-hero__brand"
+                href="/#home"
+                onClick={closeMenu}
+              >
+                <Image
+                  alt=""
+                  height={64}
+                  sizes="128px"
+                  src="/fegart-logo-2.png"
+                  width={164}
+                />
+              </Link>
               <Button
                 aria-label="Close menu"
                 className="home-hero__menu-close"

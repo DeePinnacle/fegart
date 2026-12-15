@@ -1049,13 +1049,16 @@ body {
 }
 
 .home-hero__brand {
+  display: inline-flex;
   width: fit-content;
-  color: #f8f3ed;
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: clamp(1.6rem, 2.2vw, 2rem);
-  letter-spacing: 0.13em;
-  line-height: 1;
+  align-items: center;
   text-decoration: none;
+}
+
+.home-hero__brand img {
+  width: auto;
+  height: clamp(3.25rem, 6vw, 4.25rem);
+  object-fit: contain;
 }
 
 .home-hero__links {
@@ -1337,8 +1340,8 @@ body {
     padding-inline: clamp(1.25rem, 5vw, 2.5rem);
   }
 
-  .home-hero__brand {
-    font-size: 1.65rem;
+  .home-hero__brand img {
+    height: 3rem;
   }
 
   .home-hero__links {
